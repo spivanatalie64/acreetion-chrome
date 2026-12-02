@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "version": "1.0.0",
+  "name": "AcreetionOS Fast",
+  "description": "AcreetionOS browser chrome: #63ff9e on #0b0f0c, the acreetion-settings accent.",
+  "theme": {
+    "colors": {
+      "frame": [11, 15, 12],
+      "frame_inactive": [24, 32, 26],
+      "toolbar": [11, 15, 12],
+      "tab_text": [99, 255, 158],
+      "tab_background_text": [214, 255, 232],
+      "background_tab": [24, 32, 26],
+      "bookmark_text": [99, 255, 158],
+      "ntp_background": [11, 15, 12],
+      "ntp_text": [99, 255, 158],
+      "button_background": [24, 32, 26],
+      "omnibox_background": [24, 32, 26],
+      "omnibox_text": [214, 255, 232]
+    },
+    "properties": {
+      "ntp_logo_alternate": 0
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

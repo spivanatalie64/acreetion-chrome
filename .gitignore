@@ -1,0 +1,4 @@
+# Signing keys must never be committed; the packed crx is reproducible.
+# Chrome packs to the directory's sibling, hence the root paths.
+/theme.crx
+/theme.pem
